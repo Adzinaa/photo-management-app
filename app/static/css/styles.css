@@ -1,0 +1,61 @@
+body {
+    background-color: #ef9ee2;
+    margin-top: 30px; /* Crește spațiul de la marginea de sus */
+}
+
+.ribbon {
+    height: 40px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.navbar-nav .nav-link {
+    color: #746c7d;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #353440;
+}
+
+.navbar-toggler {
+    border-color: #796c7d;
+}
+
+.card {
+    background-color: #f8f9fa; /* Fundal card */
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0px 10px 25px rgba(92, 4, 49, 0.221); /* Umbra cardului */
+}
+
+.login-form .btn-primary {
+    background-color: #9257bf; /* Culoare buton */
+    border: none;
+}
+
+.title-message {
+    font-size: 50px; /* Mărește dimensiunea fontului pentru mesaj */
+    font-family: 'Times New Roman';
+}
+
+.message {
+    font-size: 16px; /* Mărește dimensiunea fontului pentru mesaj */
+    font-family: 'Times New Roman';
+}
+
+.message-about-me {
+    font-size: 20px; /* Mărește dimensiunea fontului pentru mesaj */
+    font-family: 'Times New Roman';
+    color:rgb(0, 0, 0)
+}
+
+.about-me-container {
+    background-color: rgba(245, 245, 220, 0.484);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 15px #682f94;
+}
+

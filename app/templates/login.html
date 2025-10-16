@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block content %}
+    
+
+<div class="container mid-page">
+    <div class="row justify-content-center space-above">
+        <div class="col-md-6 center-text">
+            <h1 class="card-title mb-4 title-message">Login</h1>
+        </div>
+    </div>
+
+    <div class="row justify-content-center">
+        <div class="col-md-6 center-text">
+            <div class="card">
+                <div class="card-body">
+                    <form method="post" class="login-form">
+                        {% if error_msg %}
+                            <div class="alert alert-danger error-message" role="alert">
+                                {{ error_msg }}
+                            </div>
+                        {% endif %}
+                        <div class="form-group">
+                            <label for="username">Username</label>
+                            <input type="text" class="form-control smaller-label" name="username" id="username" placeholder="Enter your username">
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" class="form-control smaller-label" name="password" id="password" placeholder="Enter your password">
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block larger-button space-above">Login</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row justify-content-center space-below">
+        <div class="col-md-6 center-text">
+            <p class="messages">Login to access your account.</p>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

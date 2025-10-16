@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Photo Gallery{% endblock %}
+{% block content %}
+<div class="container mt-4">
+    <!-- Afișează toate imaginile din folder -->
+    <div class="row">
+        {% for image in home_images %}
+            <div class="col-lg-4 col-md-3 col-4 mb-3">
+                <img src="{{ url_for('static', filename='photos/' ~ image) }}" class="img-fluid img-thumbnail">
+            </div>
+        {% endfor %}
+        {% if authenticated %}
+            {% for image in uploaded_images %}
+                <div class="col-lg-4 col-md-3 col-4 mb-3">
+                    <img src="{{ url_for('static', filename='uploads/' ~ image) }}" class="img-fluid img-thumbnail">
+                </div>
+            {% endfor %}
+        {% endif %}
+    </div>
+</div>
+{% endblock %}
